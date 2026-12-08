@@ -1,19 +1,17 @@
 # Greetings & Salutations, 
 
-I'm Himanshu Thapa, Agentic AI Lead and Data Scientist with 8+ years building and deploying quantitative decision engines for wealth and asset management. Expert in portfolio optimization, risk/performance analytics, and scalable model delivery for advisor/client platforms. Strong Python + API/service development with ML/LLM Ops and cloud-native deployment. Applied Gen AI/LLMs to modernize research and operations, including evaluation/monitoring and safe rollout. Built AI agents and n8n automation to connect data, models and business workflows end-to-end. 
+I'm Himanshu Thapa, Agentic AI Lead and Data Scientist with 8+ years building and deploying quantitative decision engines for Financial Services, Insurance, Retail Banking, Wealth and Asset management. Expert in portfolio optimization, risk/performance analytics, and scalable model delivery for advisor/client platforms. Strong Python + API/service development with ML/LLM Ops and cloud-native deployment. Applied Gen AI/LLMs to modernize research and operations, including evaluation/monitoring and safe rollout. Built AI agents and n8n automation to connect data, models and business workflows end-to-end. 
   
-## Agentic AI| Quantitative Finance | Machine Learning | Cloud Computing
+## Agentic AI| Data Science | Machine Learning | Cloud Computing
 
-KEY STRENGTHS
-  
-- Quantitative Research for Capital Markets
-- Advanced ML & GenAI Modeling
-- Algorithmic Trading & Strategy Optimization
-- Market & Alternative Data Engineering
-- Model Validation and Back-Testing
-- Stakeholder Communication & Technical Leadership
- 
-His experience spans AI-powered investment research, portfolio analytics, factor investing, financial document intelligence, and automation of investment workflows. By combining deep expertise in data science, machine learning, and capital markets, Heath develops scalable solutions that enhance research productivity, improve decision-making, and create measurable business value across wealth management and asset management organizations.
+Data engineering: Python, SQL, PostgreSQL, Kafka, ETL
+Data science: ML, statistical modelling, forecasting
+AI engineering: LLMs, RAG, embeddings, vector databases
+Agentic AI: LangGraph, MCP, memory, orchestration
+Backend: Django, FastAPI, APIs, microservices
+Infrastructure: Docker, cloud deployment, CI/CD
+Governance: Explainability, auditability, human approvals
+Business impact: Cost reduction, revenue, productivity, risk reduction
 
 ## Skills
 - Generative & Agentic AI: RAG design and optimization, LangGraph, LangChain, Multi-agent and tool-calling workflows, prompt engineering, embeddings and vector databases (Chroma), GPT, Claude, Llama, LLM evaluation and benchmarking (hallucination, faithfulness, retrieval accuracy)
