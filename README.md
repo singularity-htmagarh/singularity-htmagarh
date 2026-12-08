@@ -4,16 +4,17 @@ I'm Himanshu Thapa, Agentic AI Lead and Data Scientist with 8+ years building an
   
 ## Agentic AI| Data Science | Machine Learning | Cloud Computing
 
-Data engineering: Python, SQL, PostgreSQL, Kafka, ETL
-Data science: ML, statistical modelling, forecasting
-AI engineering: LLMs, RAG, embeddings, vector databases
-Agentic AI: LangGraph, MCP, memory, orchestration
-Backend: Django, FastAPI, APIs, microservices
-Infrastructure: Docker, cloud deployment, CI/CD
-Governance: Explainability, auditability, human approvals
-Business impact: Cost reduction, revenue, productivity, risk reduction
-
 ## Skills
+- Data engineering: Python, SQL, PostgreSQL, Kafka, ETL
+- Data science: ML, statistical modelling, forecasting
+- AI engineering: LLMs, RAG, embeddings, vector databases
+- Agentic AI: LangGraph, MCP, memory, orchestration
+- Backend: Django, FastAPI, APIs, microservices
+- Infrastructure: Docker, cloud deployment, CI/CD
+- Governance: Explainability, auditability, human approvals
+- Business impact: Cost reduction, revenue, productivity, risk reduction
+
+## Advance Topics
 - Generative & Agentic AI: RAG design and optimization, LangGraph, LangChain, Multi-agent and tool-calling workflows, prompt engineering, embeddings and vector databases (Chroma), GPT, Claude, Llama, LLM evaluation and benchmarking (hallucination, faithfulness, retrieval accuracy)
 - Machine Learning & Statistics: PyTorch, scikit-learn, XGBoost, transformers, deep learning, time-series forecasting, statistical modeling, model tuning, validation and back-testing.
 - MLOps & Engineering: Modular Python pipelines, MLflow, DVC, Prefect, Django, FastAPI, Docker, Kubernetes, CI/CD, model deployment
