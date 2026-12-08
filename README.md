@@ -5,7 +5,7 @@ I'm Himanshu Thapa, Agentic AI Lead and Data Scientist with 8+ years building an
 ## Agentic AI| Data Science | Machine Learning | Cloud Computing
 
 ## Skills
-- Data engineering: Python, SQL, PostgreSQL, Kafka, ETL
+- Data engineering: Python, SQL, PostgreSQL, Prefect, ETL
 - Data science: ML, statistical modelling, forecasting
 - AI engineering: LLMs, RAG, embeddings, vector databases
 - Agentic AI: LangGraph, MCP, memory, orchestration
